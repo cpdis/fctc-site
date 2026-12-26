@@ -32,6 +32,7 @@ export const LINKS = {
 export const APPS = [
   { href: "/dashboard", label: "Dashboard" },
   { href: "/cup", label: "Cup" },
+  { href: "/2026wrapped", label: "Lap" },
   { href: "/2025wrapped", label: "Wrapped" },
 ];
 ---
@@ -281,8 +282,8 @@ export const APPS = [
         }
       }
       @media (max-width: 620px) {
-        /* Phone header: the logo, all three links and the toggle stay on one
-           row. Tighter gaps and tracking make it fit at 375 px. */
+        /* Phone header: the logo, all four links and the toggle stay on one
+           row, here and in the three steps below. */
         .site-header .bar {
           gap: 14px;
         }
@@ -294,8 +295,21 @@ export const APPS = [
           letter-spacing: 0.05em;
         }
       }
+      @media (max-width: 413px) {
+        /* Most phones (375 to 412 px): smaller labels, closer together. */
+        .site-header .bar {
+          gap: 10px;
+        }
+        .site-header nav {
+          gap: 11px;
+        }
+        .site-header nav a {
+          font-size: 11.5px;
+          letter-spacing: 0.02em;
+        }
+      }
       @media (max-width: 374px) {
-        /* Small phones (320 px and up): a smaller mark, labels and toggle. */
+        /* Small phones: a smaller mark, labels and toggle. */
         .site-header .bar,
         .site-header nav {
           gap: 10px;
@@ -314,6 +328,19 @@ export const APPS = [
         }
         #theme-toggle {
           padding: 6px 7px;
+        }
+      }
+      @media (max-width: 349px) {
+        /* The smallest, down to 320 px: less room at the sides too. */
+        .site-header .bar {
+          gap: 8px;
+          padding-inline: 14px;
+        }
+        .site-header nav {
+          gap: 8px;
+        }
+        .site-header nav a {
+          letter-spacing: 0;
         }
       }
     </style>
