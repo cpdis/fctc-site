@@ -19,6 +19,7 @@ BASE="${BASE%/}"
 
 DASH="https://fctc2025.cpd.dev"
 CUP="https://fctc-cup-2026.vercel.app"
+LAP="https://fctc-wrapped-2026.vercel.app"
 
 pass=0 fail=0
 
@@ -74,6 +75,11 @@ check body "/coffee.svg" "$DASH/coffee.svg"
 echo "== wrapped (path rename: /2025wrapped -> /wrapped) =="
 check status "/2025wrapped" "$DASH/wrapped"
 check status "/2025wrapped/ada" "$DASH/wrapped/ada" # member deep link
+
+echo "== the Wednesday lap =="
+check body "/2026wrapped" "$LAP/2026wrapped"
+check body "/2026wrapped/" "$LAP/2026wrapped/"
+check body "/2026wrapped/world/r_4_2.json" "$LAP/2026wrapped/world/r_4_2.json" # the ground, fetched as you run
 
 echo "== cup =="
 check status "/cup" "$CUP/cup"

@@ -27,6 +27,7 @@ rewrites in [`vercel.json`](vercel.json):
 | `/` | this site |
 | `/dashboard` | `fctc2025.cpd.dev` (cpdis/fctc2025) |
 | `/2025wrapped` | `fctc2025.cpd.dev/wrapped` (path rename) |
+| `/2026wrapped` | `fctc-wrapped-2026.vercel.app/2026wrapped` (the Wednesday lap, built in cpdis/fctc-attendance; not in the menu) |
 | `/cup` | `fctc-cup-2026.vercel.app/cup` |
 | `/assets/*`, `/data/*`, `/fctc_logo.jpeg`, `/coffee.svg` | dashboard's root-namespace files (reserved) |
 
